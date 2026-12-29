@@ -1,57 +1,53 @@
-# 2022-Gym-Activity-Analyser
-## Overview
+# gym-log-analyser
 
-Since I started going to the gym, I have kept a log of every set of exercises I have done. This is for a project like this where I analyse the information and display the data in an easy-to-digest manner.
+Turns the gym log I keep in a spreadsheet into set counts and progress graphs.
 
-I created two versions ("g.py" and "g - new.py") of this with functionality that I didn't end up fully completing or merging.
+**Status:** unfinished. Both versions work, but I never merged them. I still keep the log, so I may come back to it.
 
-The outputs of the two versions of the activity analyser are shown in their respective "Page View" folders in the repository.
+## What it does
 
-Now that I have found this program I have decided that I will redo the project in the future when I get the time because I still keep track of what I do and still do not have a very good method of analysing it.
+| | `g.py` (version 1) | `g - new.py` (version 2) |
+|---|---|---|
+| Answers | How much have I trained each muscle? | Am I getting better at this exercise? |
+| Shows | Number of sets for each exercise and muscle group | A graph of my score over time |
+| Can pick dates | Yes | No |
 
-## Table of Contents
+This is version 2 with the made-up log:
 
-- [Technical Description](#technical-description)
-- [Recent Edits](#recent-edits)
-- [Takeaway](#takeaway)
+![Line graph of a bench press score rising over four months](sample/bench%20press.png)
 
-## Technical Description
+The score starts from the weight lifted. It goes up with more reps, and with how tired I'd be from the sets I'd already done that day.
 
-### "g.txt" - Storage
+## How it's built
 
-This file is filled by copying and pasting the raw Google sheet of gym data that I have into a text document. This leads to data in lines separated by tabs (\t). In both of the version of the document, the document is processed in the same way:
-- Splitting the lines by tabs (\t),
-- Knowing that (this is illustrated in the "google sheet example image.png"):
-  - Every three columns (every three '\t's) is a new month of the sheet,
-  - Every day is separated by a blank line followed by the date and type of day on one line,
-- Splitting information by days based on the information above,
-- Splitting days into a list of exercises containing an exercise name and information on the sets.
+Python. Version 2 draws its graphs with `matplotlib`. Both read a text file copied straight out of the spreadsheet, where each month is three columns: a blank one, then these two.
 
-### "g.py" - Version 1
+| Date or exercise | Type of day or sets |
+|---|---|
+| 03/01/2022 | push |
+| bench press | 5x30 x4 |
+| skull crusher | 12x7.5 x2 + 10x7.5 |
 
-This version of the program goes through the dataset, works out how many times I have done certain exercises, and, based on exercise information, works out how many times I have worked certain muscle groups.
+`5x30 x4` means four sets of 5 reps at 30 kg. A blank row ends the day.
 
-The main bulk of the code is processing the dataset and once that is complete counting is quite simple.
+## How to run it
 
-### "g - new.py" - Version 2
+1. Copy `sample/g.txt` into this folder, or paste your own spreadsheet into a file called `g.txt`.
+2. Run one of these:
 
-The second version of this program has more complicated features that are not in the first. The main difference is the data being represented in the form of a graph which shows how "impressive" each time I did an exercise was with what day (from day 0 being my first recorded day in the gym) it was. "Impressiveness" is measured by estimating the "one rep max" of that exercise I would have theoretically been able to do on the day, had I tried.
+```
+python g.py
 
-The graphing in the program uses "matplotlib.pyplot". The most complicated aspect of this process was putting the data into a format that the library could use.
+pip install matplotlib
+python "g - new.py"
+```
 
-Impressiveness (one rep max estimate) takes into account:
-- General fatigue - How many exercises I had previously done that day,
-- Relavent fatigue - How many sets of the current exercise I did before my most impressive set that day.
+Version 2 asks for the file name without `.txt`, so type `g`, then an exercise such as `bench press`.
 
-## Recent Edits
-### Edits Since 2022
+## Notes to self
 
-- Fixed a small issue with exercises that were in the dataset but not in the code.
-
-## Takeaway
-### Things I Learned from the Project
-
-- Without proper planning, it is difficult to combine two different versions of code with different functionalities,
-- How to use looping in a somewhat advanced manner to change the format of data into one that is ready for processing,
-- Researching which library best solves the problem I am trying to solve (graphing in this project) before the age of ChatGPT.
-
+- Exercises are matched by exact name. `g.py` can't count one that isn't in its lists.
+- Exercises done with no weight, such as chin ups, crash the graph, because it expects a weight.
+- The menu in version 2 is empty. It goes straight to the graph.
+- If I come back to this, start again with one program that does both.
+- `g.txt` in the main folder is kept off GitHub, so my real log stays private.

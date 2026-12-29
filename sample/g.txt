@@ -1,0 +1,66 @@
+											
+	January 2022			February 2022			March 2022			April 2022	
+	03/01/2022	push		01/02/2022	pull		02/03/2022	pull		01/04/2022	push
+	bench press	5x30 x4		low row	12x37.5 x3		low row	12x45 x3		bench press	5x42.5 x3
+	chest press	12x30 x3		preacher curl	12x12.5 x2 + 10x12.5		preacher curl	12x15 x2 + 10x15		chest press	12x42.5 x3
+	skull crusher	12x7.5 x4		reverse fly	12x5 x2 + 10x5		reverse fly	12x7.5 x2 + 10x7.5		skull crusher	12x12.5 x4
+											
+	05/01/2022	pull		03/02/2022	leg		04/03/2022	leg		04/04/2022	pull
+	low row	12x35 x3		squat	6x47.5 x4		squat	6x52.5 x4		low row	12x47.5 x3
+	preacher curl	12x12.5 x4		leg curl	12x30 x2 + 10x30		leg curl	12x32.5 x2 + 10x32.5		preacher curl	12x15 x2 + 10x15
+	reverse fly	12x5 x2 + 10x5		calf raise	16x55 x2 + 14x55		calf raise	16x62.5 x4		reverse fly	12x10 x4
+											
+	08/01/2022	leg		05/02/2022	mix		07/03/2022	mix		06/04/2022	leg
+	squat	6x40 x4		bench press	5x32.5 x4		bench press	5x37.5 x3		squat	6x60 x3
+	leg curl	12x27.5 x3		low row	12x37.5 x4		low row	12x45 x2 + 10x45		leg curl	12x35 x2 + 10x35
+	calf raise	16x50 x4		shoulder press	10x20 x2 + 8x20		shoulder press	10x25 x3		calf raise	16x65 x4
+				russian twist	30x5 x3		russian twist	30x5 x2 + 28x5			
+	11/01/2022	mix								08/04/2022	mix
+	bench press	5x32.5 x4		08/02/2022	push		10/03/2022	push		bench press	5x45 x3
+	low row	12x35 x3		bench press	5x32.5 x3		bench press	5x40 x3		low row	12x47.5 x3
+	shoulder press	10x20 x2 + 8x20		chest press	12x32.5 x4		chest press	12x40 x4		shoulder press	10x25 x4
+	russian twist	30x7.5 x3		skull crusher	12x12.5 x3		skull crusher	12x15 x3		russian twist	30x7.5 x4
+											
+	13/01/2022	push		10/02/2022	pull		12/03/2022	pull		11/04/2022	push
+	bench press	5x32.5 x3		low row	12x40 x4		low row	12x42.5 x2 + 10x42.5		bench press	5x42.5 x4
+	chest press	12x32.5 x2 + 10x32.5		preacher curl	12x12.5 x3		preacher curl	12x12.5 x3		chest press	12x40 x2 + 10x40
+	skull crusher	12x10 x4		reverse fly	12x5 x3		reverse fly	12x7.5 x4		skull crusher	12x15 x2 + 10x15
+											
+	17/01/2022	pull		12/02/2022	leg		14/03/2022	leg		13/04/2022	pull
+	low row	12x35 x2 + 10x35		squat	6x47.5 x4		squat	6x55 x3		low row	12x47.5 x3
+	preacher curl	12x12.5 x4		leg curl	12x30 x3		leg curl	12x32.5 x2 + 10x32.5		preacher curl	12x17.5 x3
+	reverse fly	12x7.5 x2 + 10x7.5		calf raise	16x55 x3		calf raise	16x62.5 x3		reverse fly	12x7.5 x4
+											
+	20/01/2022	leg		15/02/2022	mix		16/03/2022	mix		15/04/2022	leg
+	squat	6x45 x2 + 4x45		bench press	5x37.5 x3		bench press	5x42.5 x4		squat	6x62.5 x2 + 4x62.5
+	leg curl	12x25 x3		low row	12x42.5 x3		low row	12x45 x4		leg curl	12x37.5 x2 + 10x37.5
+	calf raise	16x52.5 x3		shoulder press	10x25 x4		shoulder press	10x25 x3		calf raise	16x70 x3
+				russian twist	30x5 x4		russian twist	30x5 x3			
+	24/01/2022	mix								18/04/2022	mix
+	bench press	5x32.5 x3		17/02/2022	push		18/03/2022	push		bench press	5x47.5 x2 + 3x47.5
+	low row	12x37.5 x4		bench press	5x37.5 x4		bench press	5x40 x4		low row	12x50 x2 + 10x50
+	shoulder press	10x20 x3		chest press	12x35 x2 + 10x35		chest press	12x37.5 x2 + 10x37.5		shoulder press	10x27.5 x3
+	russian twist	30x5 x3		skull crusher	12x12.5 x4		skull crusher	12x12.5 x2 + 10x12.5		russian twist	30x5 x2 + 28x5
+											
+	28/01/2022	push		20/02/2022	pull		22/03/2022	pull		21/04/2022	push
+	bench press	5x35 x4		low row	12x42.5 x4		low row	12x47.5 x3		bench press	5x47.5 x3
+	chest press	12x35 x4		preacher curl	12x15 x3		preacher curl	12x12.5 x4		chest press	12x40 x4
+	skull crusher	12x10 x4		reverse fly	12x7.5 x3		reverse fly	12x10 x4		skull crusher	12x17.5 x2 + 10x17.5
+											
+				22/02/2022	leg		26/03/2022	leg		23/04/2022	pull
+				squat	6x50 x4		squat	6x57.5 x3		low row	12x47.5 x3
+				leg curl	12x30 x3		leg curl	12x35 x4		preacher curl	12x15 x3
+				calf raise	16x57.5 x3		calf raise	16x62.5 x4		reverse fly	12x10 x4
+											
+				26/02/2022	mix		28/03/2022	mix		25/04/2022	leg
+				bench press	5x37.5 x3		bench press	5x40 x3		squat	6x62.5 x4
+				low row	12x42.5 x3		low row	12x47.5 x4		leg curl	12x37.5 x3
+				shoulder press	10x22.5 x4		shoulder press	10x27.5 x3		calf raise	16x67.5 x3
+				russian twist	30x5 x4		russian twist	30x5 x3			
+										27/04/2022	mix
+				28/02/2022	push					bench press	5x47.5 x2 + 3x47.5
+				bench press	5x40 x3					low row	12x52.5 x4
+				chest press	12x37.5 x4					shoulder press	10x30 x4
+				skull crusher	12x12.5 x3					russian twist	30x5 x2 + 28x5
+											
+											

@@ -1,0 +1,9 @@
+# My real log. The made-up one is in sample/
+/g.txt
+
+# Python
+__pycache__/
+.venv/
+
+# Editor settings
+.vscode/
