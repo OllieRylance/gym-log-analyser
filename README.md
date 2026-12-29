@@ -50,4 +50,4 @@ Version 2 asks for the file name without `.txt`, so type `g`, then an exercise s
 - Exercises done with no weight, such as chin ups, crash the graph, because it expects a weight.
 - The menu in version 2 is empty. It goes straight to the graph.
 - If I come back to this, start again with one program that does both.
-- `g.txt` in the main folder is kept off GitHub, so my real log stays private.
+- Git ignores `g.txt` in the main folder, so put your own log there.
